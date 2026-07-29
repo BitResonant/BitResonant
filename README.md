@@ -1,30 +1,26 @@
-# BitResonant
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img alt="Matteo Caruso Linardon, Audio Interaction Designer and Audio Developer" src="assets/banner-light.svg">
+</picture>
 
-![Hi, I'm Matteo — audio interaction designer / audio developer](assets/banner.svg)
+## I build systems that let you hear data instead of watching it.
 
-## 🚀 About Me
+I'm Matteo Caruso Linardon, an audio interaction designer and audio developer working where electroacoustics, psychoacoustics and real-time computation meet. Two things have to hold together: the engineering that captures live signals at low latency, and the sound design that makes the result legible and comfortable to live with. Every mapping decision starts as a perceptual question: what should this feel like to hear? Only then does it become a technical one.
 
-Audio interaction designer & audio developer from Trieste. I build real-time systems where live data drives synthesis, shaped by a composer's ear.
+I'm finishing a Master's in Electronic Music at the Conservatorio Tartini in Trieste, on a research track built around interactive and data-driven audio. My field is sonification and auditory display: making information audible without making it intrusive.
 
-- 🔭 **Building:** [SoniChain](https://github.com/BitResonant/SoniChain) — RNBO engine sonifying live crypto-market microstructure · [EV Active Sound Design](https://github.com/BitResonant/EV-engine-sound-sonification) — wavetable-granular synthesis driven by OBD-II telemetry
-- 🎓 **Currently:** MA Electronic Music @ Conservatorio G. Tartini
-- 🧠 **Focus:** real-time DSP · sonification mapping · perceptually-informed synthesis
+### Looking for
 
-## 🛠️ Tech Stack
+An industry partner to take that research into applied work: an MSc thesis project, an internship, or a research collaboration where a composer's ear drives the perceptual side of the problem.
 
-![Max/MSP](https://img.shields.io/badge/MAX%2FMSP-525252?style=for-the-badge)
-![RNBO](https://img.shields.io/badge/RNBO-0EA5E9?style=for-the-badge)
-![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Svelte](https://img.shields.io/badge/SVELTE-FF3E00?style=for-the-badge&logo=svelte&logoColor=white)
-![Arduino](https://img.shields.io/badge/ARDUINO-00878F?style=for-the-badge&logo=arduino&logoColor=white)
-![OSC](https://img.shields.io/badge/OSC-38BDF8?style=for-the-badge)
-![MediaPipe](https://img.shields.io/badge/MEDIAPIPE-0097A7?style=for-the-badge&logo=mediapipe&logoColor=white)
+### Working with
 
-## 📊 GitHub Stats
+Max/MSP and RNBO · Python · Web Audio · OSC · real-time DSP. Currently learning JUCE and C++.
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=BitResonant&show_icons=true&hide_border=true&bg_color=00000000&title_color=38BDF8&icon_color=38BDF8&text_color=8B949E&ring_color=38BDF8)
-![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=BitResonant&layout=compact&hide_border=true&bg_color=00000000&title_color=38BDF8&text_color=8B949E)
+### About the repositories below
+
+Each project was designed, built and documented end to end. The READMEs carry the engineering detail: measurement tables, the reasoning behind each mapping, and the approaches that failed before the ones that worked.
 
 ---
 
-[![YouTube](https://img.shields.io/badge/YouTube-@BitResonant-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@BitResonant) · portfolio site in the works
+[carusolinardon.com](https://carusolinardon.com) · [LinkedIn](https://www.linkedin.com/in/matteo-caruso-linardon) · [YouTube](https://www.youtube.com/@BitResonant) · [CV (PDF)](https://carusolinardon.com/assets/matteo-caruso-linardon-cv.pdf)
